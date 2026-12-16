@@ -25,6 +25,6 @@ I build models and the systems that run them, from causal inference and forecast
 Source: [Praxis](https://github.com/BhargavKumarNath/Praxis), [SystolicDrift](https://github.com/BhargavKumarNath/SystolicDrift), [PageForge](https://github.com/BhargavKumarNath/PageForge), [CUDA kernels](https://github.com/BhargavKumarNath/custom_cuda_kernels). More [case studies](https://precisionmechanism.dev/projects) and [notes on results that did not hold up](https://precisionmechanism.dev/log).
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/BhargavKumarNath/BhargavKumarNath/output/github-contribution-grid-snake-dark.svg">
-  <img src="https://raw.githubusercontent.com/BhargavKumarNath/BhargavKumarNath/output/github-contribution-grid-snake.svg" width="724" alt="Animated snake eating my GitHub contribution calendar">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/BhargavKumarNath/BhargavKumarNath/output/skyline-dark.svg">
+  <img src="https://raw.githubusercontent.com/BhargavKumarNath/BhargavKumarNath/output/skyline-light.svg" width="724" alt="My last year of GitHub contributions as an animated 3D skyline">
 </picture>
