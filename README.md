@@ -3,7 +3,7 @@
   <img src="./assets/header-light.svg" width="724" alt="Bhargav Kumar Nath, Data Scientist and Machine Learning Engineer. Patterns first. Precision always.">
 </picture>
 
-I build models and the systems that run them, from causal inference and forecasting down to CUDA kernels and Rust. Based in Leeds, UK. Currently a Software & Research Engineer on contract with Mercor, and open to ML engineering and applied research roles.
+I build models and the systems that run them, from causal inference and forecasting down to CUDA kernels and Rust. Based in Leeds, UK. Open to ML engineering roles.
 
 [Website](https://precisionmechanism.dev/) · [Resume](https://precisionmechanism.dev/resume) · [LinkedIn](https://www.linkedin.com/in/bhargavkumarnath/) · [Email](mailto:bhargavkumarnathh@gmail.com)
 
